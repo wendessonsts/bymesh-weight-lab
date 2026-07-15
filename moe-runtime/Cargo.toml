@@ -1,0 +1,19 @@
+[package]
+name = "bymesh-moe-runtime"
+version = "0.1.0"
+edition = "2021"
+description = "Expert-residency runtime prototype: lossless Q6 MoE under a hard RAM budget"
+
+[workspace]
+
+[dependencies]
+libc = "0.2"
+rayon = "1"
+
+[[bin]]
+name = "moe-bench"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1

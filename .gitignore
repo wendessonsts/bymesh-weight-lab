@@ -1,0 +1,11 @@
+# Build artifacts
+moe-runtime/target/
+
+# Local caches
+moe-runtime/.vocab_cache.json
+__pycache__/
+*.pyc
+
+# Local traces and scratch
+*.jsonl
+.DS_Store
